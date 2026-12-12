@@ -1,6 +1,4 @@
 # 📊 Retail Sales Analysis: SQL Case Study (EDA)
-
-## 🔍Overview
 An exploratory SQL analysis of retail orders across regions, product categories and customer segments, answering 8 business questions on sales, profit and where the business should focus.
 
 ## 📌Highlights
@@ -19,7 +17,7 @@ High sales do not guarantee a healthy business. Revenue can look strong while pr
 * Which categories, regions and customer segments are underperforming?
 * Where should the business invest or fix first?
 
-## Project scope & methodology
+## 🔍Project scope & methodology
 | Component | Details |
 | :--- | :--- |
 | **Business&nbsp;case** | Improve profitability, not just sales, by finding the products, regions, and customers that drive or drain profit. |
@@ -95,6 +93,8 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 #### 8. Profitability Check
 ![Profitability Check](images/08_profitability_check.png)
 
+</details>
+
 ## 📊Insights & Business Implications
 
 **Furniture sells, but does not earn:** High revenue paired with a thin margin points to a cost, pricing, or discounting problem that sales volume alone hides.
@@ -113,8 +113,9 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 * **5. Shift marketing and inventory spend** toward Technology and Office Supplies, the high-margin categories.
 
 ## Limitations
-- The dataset has no discount or cost fields, so the cause of Furniture's low margin cannot be confirmed.
-- Order frequency and customer counts were not queried, so the South volume explanation is a reasonable reading, not a proven one.
+> [!NOTE]
+>- The dataset has no discount or cost fields, so the cause of Furniture's low margin cannot be confirmed.
+>- Order frequency and customer counts were not queried, so the South volume explanation is a reasonable reading, not a proven one.
 
 ## Repository Structure
 
