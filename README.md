@@ -32,7 +32,7 @@ High sales do not guarantee a healthy business. Revenue can look strong while pr
 **Queries:** sql_queries/
 
 ## 📚Dataset Description
-Sample retail dataset of 18 fields covering orders, customers, products and revenue: ```Order_ID,``` ```Year,``` ```Order_Date,``` ```Month,``` ```Ship_Mode,``` ```Customer_ID,``` ```Customer_Name,``` ```Segment,``` ```City,``````State,``` ```Postal_Code,``` ```Region,``` ```Product_ID,``` ```Category,``` ```Sub_Category,``` ```Sales,``` ```Quantity,``` ```Profit.```
+Sample retail dataset of 18 fields covering orders, customers, products, and revenue: `Order_ID`, `Year`, `Order_Date`, `Month`, `Ship_Mode`, `Customer_ID`, `Customer_Name`, `Segment`, `City`, `State`, `Postal_Code`, `Region`, `Product_ID`, `Category`, `Sub_Category`, `Sales`, `Quantity`, `Profit`.
 
 _The data was found clean during validation, so cleaning was minimal (see the scope table above)._
 
