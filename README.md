@@ -119,8 +119,6 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 
 ## Repository Structure
 
-## Repository Structure
-
 ```text
 ├── images/         # 8 query output screenshots (01–08)
 ├── sql_queries/    # 8 SQL analysis scripts (01–08)
