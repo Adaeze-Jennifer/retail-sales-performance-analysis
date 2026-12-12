@@ -1,47 +1,56 @@
-# 📊 Retail Sales Analysis SQL (EDA)
-This analysis was conducted on a retail sales dataset containing information on order, customers, products, and revenue across multiple regions, product categories, and customer segments. 
+# 📊 Retail Sales Analysis: SQL Case Study (EDA)
 
 ## 🔍Overview
-This project performs Exploratory Data Analysis (EDA) on Retail sales data using SQL. Eight SQL queries were developed to answer key business questions related to overall performance, sales trends, regional distribution, product profitability, customer segmentation, high-value transactions, sub-category rankings, and profitability thresholds. 
+An exploratory SQL analysis of retail orders across regions, product categories and customer segments, answering 8 business questions on sales, profit and where the business should focus.
 
-The goal is to uncover actionable insights that can support strategic business decision-making.
+## 📌Highlights
+* **Total performance:** $2,297,200.65 in sales and $286,396.59 in profit, a margin of about **12.5%**.
+* **Furniture has a margin problem:** it is the second-largest category by sales ($741,999.74) but earns only **$18,451.10** in profit, a margin of about **2.5%** against 17% or more for Technology and Office Supplies.
+* **Technology leads on every measure:** highest sales ($836,154.02), highest profit ($145,455.54) and most of the largest orders.
+* **Profit depends on Copiers:** this one sub-category earns $55,617.88, almost **20%** of all profit.
+* **South trails West by over $333,000** in sales, and its gap looks like a volume problem, not lower spending per order.
 
-## 📌Objectives
-- Explore and understand the structure of the retail sales dataset using SQL
-- Analyse key sales and profitability trends over time.
-- Identify key revenue drivers and high-performing product segments.
-- Evaluate performance across regions, product categories, and customer segments.
-- Generate data-driven insights to support business decision-making.
+## 🛠Tools
+Microsoft SQL Server (querying, aggregation, filtering, ranking) and Excel (initial data validation).
   
-## ❓Business Questions
-1. Data Overview: What does the dataset look like? Retrieve the first 10 records
-2. Total Sales Performance: What are the total sales and total profit across all orders?
-3. Regional Analysis: Which region generates the highest total sales?
-4. Product Category Performance: What are the total sales and profit by product category?
-5. Customer Segment Analysis: What is the Average sales per order for each customer segment?
-6. High-Value Orders: Which orders have sales greater than $1,000.00
-7. Top-Performing Sub-Categories: What are the top 5 sub-categories by total profit?
-8. Profitability Check: Which product categories have total profit greater than $10,000.00?
+## ❓Business problem
+High sales do not guarantee a healthy business. Revenue can look strong while profit is thin, and one weak category or region can hide behind a good total. This project answers three questions for retail management:
+* Where do sales and profit actually come from?
+* Which categories, regions and customer segments are underperforming?
+* Where should the business invest or fix first?
+
+## Project scope & methodology
+| Component | Details |
+| :--- | :--- |
+| **Business&nbsp;case** | Improve profitability, not just sales, by finding the products, regions, and customers that drive or drain profit. |
+| **Stakeholders** | **Sales leadership** (regional targets and growth), **Merchandising / Product** (category pricing, margins, and range), and **Marketing** (customer segments and purchase frequency). |
+| **Measurement&nbsp;plan** | Track total sales, total profit, and profit margin, plus sales and profit by region, category, and sub-category, and average sales per order by customer segment. |
+| **Data&nbsp;preparation** | Validated in Excel for missing values, duplicates, and inconsistencies. In SQL, converted `Sales` and `Profit` to `DECIMAL(10,2)` and confirmed the schema with `sp_help`. |
+| **Data&nbsp;structure** | One row per order record, covering order, customer, product, and financial fields. Profit margin is calculated as total profit divided by total sales. |
+| **Analysis&nbsp;&amp;&nbsp;output** | 8 SQL queries using aggregation, grouping, filtering, and ranking, with each result captured as a query-output screenshot. |
+
+**Queries:** sql_queries/
 
 ## 📚Dataset Description
-- **Source:** Sample retail Sales dataset containing transactional data on orders, customers, products, and revenue used for SQL-based EDA.
-- **Columns:** Order_ID, Year, Order_Date, Month, Ship_Mode, Customer_ID, Customer_Name, Segment, City, State, Postal_Code, Region, 
-  Product_ID, Category, Sub_Category, Sales, Quantity, Profit. 
+Sample retail dataset of 18 fields covering ```orders```, ```customers```, ```products and revenue: ```Order_ID```, ```Year```, ```Order_Date```, ```Month```, ```Ship_Mode```, ```Customer_ID```, ```Customer_Name```, ```Segment```, ```City```, ```State```, ```Postal_Code```, ```Region```, ```Product_ID```, ```Category```, ```Sub_Category```, ```Sales```, ```Quantity```, ```Profit```.
 
-## 🛠Tools & Technologies Used
-- Microsoft SQL Server - Used for data querying, transformation, and Exploratory Data Analysis (EDA).
-- Microsoft Excel - Used for initial data validation and preliminary inspection.
-  
-## 🧹Data Cleaning and Preparation
-Data cleaning was minimal, as the dataset was largely well-structured and consistent.
+_The data was found clean during validation, so cleaning was minimal (see the scope table above)._
 
-Initial validation was performed in Excel to check for missing values, duplicates, and inconsistencies. Key fields such as quantity, sales and profit-related attributes were found to be complete and valid.
+## 📈Key Analytical Findings
 
-Within SQL, minor data preparation steps were carried out to ensure analytical accuracy. The 'Sales' and 'Profit' columns were converted to DECIMAL(10,2) to maintain numerical precision during aggregation and calculations.
+## Key Findings
+| # | Question | Result |
+| :---: | :--- | :--- |
+| 1 | **Total&nbsp;performance** | **$2,297,200.65** sales, **$286,396.59** profit (**12.5%** margin) |
+| 2 | **Top&nbsp;region** | **West** $725,457.75, then East $678,781.30, Central $501,239.77, South $391,721.83 |
+| 3 | **Category&nbsp;performance** | **Technology** $145,455.54 profit, Office Supplies $122,489.95, Furniture $18,451.10 |
+| 4 | **Customer&nbsp;segments** | Average order: **Home Office** $240.97, Corporate $233.82, Consumer $223.73 |
+| 5 | **High-value&nbsp;orders** | Largest order: **$22,638.48** (Technology, Machines, Home Office, South) |
+| 6 | **Top&nbsp;sub-categories&nbsp;by&nbsp;profit** | **Copiers, Phones, Accessories, Paper, Binders** (all above $30,000) |
+| 7 | **Profit&nbsp;above&nbsp;$10,000** | All three categories pass; **Furniture** is lowest at $18,451.10, about one-eighth of Technology's profit |
 
-Additionally, the 'sp_help' command was utilised to verify the table schema and confirm that all data types were correctly defined before analysis began.
 
-## 📈Key Findings
+
 ### 1. Data Overview
 The first 10 records of the dataset were retrieved to understand its structure, column composition, and data types. This step provides a foundational view of how the data is organised before deeper analysis is performed.
 ![Data Overview](images/01_data_overview.png)
