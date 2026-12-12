@@ -27,7 +27,7 @@ High sales do not guarantee a healthy business. Revenue can look strong while pr
 | **Data&nbsp;structure** | One row per order record, covering order, customer, product, and financial fields. Profit margin is calculated as total profit divided by total sales. |
 | **Analysis&nbsp;&amp;&nbsp;output** | 8 SQL queries using aggregation, grouping, filtering, and ranking, with each result captured as a query-output screenshot. |
 
-**Queries:** [sql_queries](https://github.com/Adaeze-Jennifer/Retail-Sales-Analysis-SQL/tree/main/sql_queries)
+**Full Queries:** [sql_queries](https://github.com/Adaeze-Jennifer/Retail-Sales-Analysis-SQL/tree/main/sql_queries)
 
 ## 📚Dataset Description
 Sample retail dataset of 18 fields covering orders, customers, products, and revenue: `Order_ID`, `Year`, `Order_Date`, `Month`, `Ship_Mode`, `Customer_ID`, `Customer_Name`, `Segment`, `City`, `State`, `Postal_Code`, `Region`, `Product_ID`, `Category`, `Sub_Category`, `Sales`, `Quantity`, `Profit`.
