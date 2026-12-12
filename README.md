@@ -49,67 +49,80 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 | 6 | **Top&nbsp;sub-categories&nbsp;by&nbsp;profit** | **Copiers, Phones, Accessories, Paper, Binders** (all above $30,000) |
 | 7 | **Profit&nbsp;above&nbsp;$10,000** | All three categories pass; **Furniture** is lowest at $18,451.10, about one-eighth of Technology's profit |
 
+<details>
+<summary><strong>See the detail and query output screenshots</strong></summary>
 
+<br>
 
-### 1. Data Overview
-The first 10 records of the dataset were retrieved to understand its structure, column composition, and data types. This step provides a foundational view of how the data is organised before deeper analysis is performed.
+### Category Sales vs Profits
+|   **Category**  |  **Sales**  |  **Profit** | **Margin** |
+|:---------------:|:-----------:|:-----------:|:----------:|
+| Technology      | $836,154.02 | $145,455.54 | 17.4%      |
+| Furniture       | $741,999.74 | $18,451.10  | 2.5%       |
+| Office Supplies | $719,046.89 | $122,489.95 | 17.0%      |
+
+### Top 5 sub-categories by profit
+| **Sub-category** | **Profit** |
+|:----------------:|:----------:|
+| Copiers          | $55,617.88 |
+| Phones           | $44,516.16 |
+| Accessories      | $41,936.78 |
+| Paper            | $34,053.10 |
+| Binders          | $30,221.48 |
+
+### Output Query Screenshots
+#### 1. Data Overview
 ![Data Overview](images/01_data_overview.png)
 
-### 2. Total Sales Performance
-The business generated total sales of $2,297,200.65 against a total profit of $286,396.59 across all orders with a profit margin of approximately 12.5%. While the revenue figure is strong, the margin indicates that a significant portion of sales value is absorbed by costs, making profitability at the category and sub-category level a more useful lens for strategic decisions than total sales alone.
+#### 2. Total Sales Performance
 ![Total Sales Performance](images/02_total_sales_performance.png)
 
-### 3. Regional Analysis
-All four regions were ranked in descending order, expanding beyond the single result the brief required to enable direct comparison. West leads with $725,457.75 in total sales, followed by East at $678,781.30, Central at $501,239.77, and South at $391,721.83. The gap between West and South is substantial at over $333,000  suggesting that either South is an underserved market with growth potential, or that the product mix resonates more strongly in western markets. This warrants further investigation before any regional resource allocation decisions are made.
+#### 3. Regional Analysis
 ![Regional Analysis](images/03_regional_sales_performance.png)
 
-### 4. Product Category Performance
-Technology is the highest-grossing category at $836,154.02 in sales and $145,455.54 in profit. Furniture follows with $741,999.74 in sales but only $18,451.10 in profit — a striking contrast that reveals a serious margin problem. Office Supplies, despite being the lowest in sales at $719,046.89, delivers $122,489.95 in profit, outperforming Furniture by nearly seven times on profitability. Furniture is generating substantial revenue but retaining very little of it, which is the single most important cost structure issue surfaced in this analysis.
+#### 4. Product Category Performance
 ![Top-Performing Product Categories](images/04_product_category_performance.png)
 
-### 5. Customer Segment Analysis
-Average sales per order are closely clustered across all three segments: Home Office leads at $240.97, Corporate follows at $233.82, and Consumer sits at $223.73. The narrow spread suggests that purchasing behaviour is relatively consistent across segments, with no single group dramatically outspending the others on a per-order basis. However, differences in order frequency and total volume across segments would require a further query to fully assess.
+#### 5. Customer Segment Analysis
 ![Customer Segment Analysis](images/05_customer_segment_analysis.png)
 
-### 6. High-Value Orders
-Filtering for orders above $1,000 and sorting in descending order surfaces the business's most commercially significant transactions. The top result is a Technology —> Machines order by Sean Miller (Home Office segment, South region) valued at $22,638.48. The top ten results are overwhelmingly Technology orders, with Copiers and Machines dominating and Binders appearing as the only Office Supplies sub-category in the high-value tier. This confirms that Technology drives not just the highest sales volume but also the largest individual transactions.
+#### 6. High-Value Orders
 ![High-Value Orders](images/06_high_value_orders.png)
 
-### 7. Top Performing Sub-Categories
-The five most profitable sub-categories are Copiers at $55,617.88, Phones at $44,516.16, Accessories at $41,936.78, Paper at $34,053.10, and Binders at $30,221.48. All five clear the $30,000 profit mark. Copiers alone account for nearly 20% of total business profit despite being a single sub-category, a concentration that makes their consistent performance critical to the business's overall financial health.
+#### 7. Top Performing Sub-Categories
 ![Top-Performing Sub-Category](images/07_top_performing_sub-category.png)
 
-### 8. Profitability Check
-All three product categories clear the $10,000 profit threshold: Technology at $145,455.54, Office Supplies at $122,489.95, and Furniture at $18,451.10. While all three pass the filter, the Furniture result sits at barely one-eighth of Technology's profit despite comparable sales volume. Furniture technically qualifies as profitable but is the weakest performer by a significant margin and should not be treated on equal footing with the other two categories in strategic planning.
+#### 8. Profitability Check
 ![Profitability Check](images/08_profitability_check.png)
 
-## 📊Business Insights
-**🚪Furniture** is the most urgent concern in this dataset. It ranks second in total sales yet delivers a profit margin of just 2.5% — compared to Technology at 17.4% and Office Supplies at 17%. That gap is not a rounding difference; it is a structural problem. A category generating $741,999.74 in revenue but retaining only $18,451.10 of it is actively consuming sales resource, operational capacity, and likely discount budget, while contributing minimally to the bottom line. Whether the root cause is supplier costs, aggressive discounting, or high return rates, management cannot treat Furniture as a performing category based on its sales rank alone.
+## 📊Insights & Business Implications
 
-**💻Technology** is the business's most valuable asset across every measurable dimension —> highest sales, highest profit, highest individual order values, and the dominant presence in the top sub-category profit rankings. Copiers alone generate $55,617.88 in profit, nearly 20% of the entire business's total profit from a single sub-category. That level of concentration is both a strength and a vulnerability. If Copier demand softens through market saturation, competitor pricing, or product cycle changes, the impact on overall profitability would be immediate and significant. Management should be building depth in the other high-performing sub-categories rather than relying on Copiers to carry a disproportionate share.
+**Furniture sells, but does not earn:** High revenue paired with a thin margin points to a cost, pricing, or discounting problem that sales volume alone hides.
 
-**📌The high-value orders result adds an important dimension to the regional picture.** The single highest transaction '$22,638.48' belongs to a Home Office customer in the South region. South ranks last in total sales, yet it surfaces in the highest individual order. This suggests that South's low aggregate performance may be masking a smaller but high-spending customer base that is currently underserved. A targeted high-value account strategy in South could unlock disproportionate returns relative to the acquisition investment required.
+**Technology carries the business, creating concentration risk:** Copiers alone generate roughly a fifth of total profit, meaning any dip in that single sub-category would quickly hit the bottom line.
 
-**📌Average order value across all three customer segments sits within a $17 range.** Home Office at $240.97, Corporate at $233.82, Consumer at $223.73. The segments are effectively indistinguishable on a per-order basis. This means that any revenue difference between segments is driven entirely by order frequency and total transaction volume, not by how much each type of customer spends when they do buy. Management should prioritise increasing purchase frequency across all segments rather than trying to push average order value higher.
+**South's underperformance is a volume issue, not order size:** Average order values are consistent across segments and the largest single order came from the South, pointing to a small, high-spending customer base that is likely underserved.
 
-## 📉Notable Trends
-The business's profit architecture is built almost entirely on two of its three product categories. Technology and Office Supplies together account for $267,945.49 of the $286,396.59 total profit, leaving Furniture responsible for just $18,451.10. This is not a balanced portfolio. It means the business's financial health is structurally dependent on Technology and Office Supplies performing consistently, with Furniture adding sales volume but not meaningful profit contribution.
-
-All five top-performing sub-categories belong to either Technology or Office Supplies. Furniture does not appear once in the profitability rankings despite being the second-highest category by sales. The pattern is consistent and directional. Furniture sells, but it does not earn. Until that changes, it should be deprioritised in promotional and inventory investment decisions.
-
-The West-to-South regional gap of over $333,000 in total sales is the largest geographic disparity in the dataset and the most actionable. Since average order values are consistent across customer segments, the gap is almost certainly a volume problem —> fewer customers or fewer orders, or both — rather than a difference in how much South customers spend per transaction. That makes it a solvable acquisition and coverage problem, not a demand problem, and the most straightforward geographic growth lever available to the business.
+**Segment spending per order is flat:** Because customers spend roughly the same amount per order across segments, revenue growth will come from driving higher purchase frequency rather than larger basket sizes.
 
 ## 💡Recommendations
-- **Address Furniture Profitability:** Conduct a cost and pricing review for the Furniture category to identify the root cause of low margins. Consider reducing discounting, renegotiating supplier costs, or discontinuing consistently underperforming sub-categories.
+* **1. Review Furniture costs and pricing:** check supplier costs, discount levels and returns, and consider dropping consistently weak sub-categories.
+* **2. Build depth in Technology:** invest in Phones and Accessories alongside Copiers to reduce reliance on one sub-category.
+* **3. Grow South:** focus on customer acquisition and high-value accounts.
+* **4. Raise purchase frequency:** loyalty programs and targeted promotions across all segments.
+* **5. Shift marketing and inventory spend** toward Technology and Office Supplies, the high-margin categories.
 
-- **Leverage Technology Strength:** Increase investment in high-performing Technology sub-categories such as Copiers and Phones, while also diversifying to reduce over-reliance on a single product line.
+## Limitations
+- The dataset has no discount or cost fields, so the cause of Furniture's low margin cannot be confirmed.
+- Order frequency and customer counts were not queried, so the South volume explanation is a reasonable reading, not a proven one.
 
-- **Expand in Underperforming Regions:** Focus customer acquisition and market expansion efforts in the South region, where lower sales appear to be driven by volume rather than spending behaviour.
+## Repository Structure
 
-- **Increase Customer Purchase Frequency:** Since average order value is consistent across segments, implement strategies such as loyalty programs, targeted promotions, and retention campaigns to drive repeat purchases.
-
-- **Optimise Product Mix:** Prioritise inventory and marketing resources toward high-margin categories like Technology and Office Supplies, while reassessing the strategic role of low-margin categories.
-
+```text
+├── sql_queries/    # The 8 SQL queries
+├── images/         # Query output screenshots
+└── README.md       # Project documentation and findings
+```
 
 ## 📒Project Notebook 
 - [**View Full Analysis**](https://github.com/Adaeze-Jennifer/Retail-Sales-Analysis-SQL/tree/main/sql_queries) - A comprehensive SQL-based analysis of retail sales data.
