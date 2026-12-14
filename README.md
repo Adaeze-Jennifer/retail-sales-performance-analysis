@@ -1,4 +1,4 @@
-# 📊 Retail Sales Analysis: SQL Case Study
+# Retail Sales Analysis: SQL Case Study📊 
 An exploratory SQL analysis of retail orders across regions, product categories and customer segments, answering 8 business questions on sales, profit and where the business should focus.
 
 ## 📌Highlights
