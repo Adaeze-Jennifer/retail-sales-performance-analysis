@@ -127,7 +127,7 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 
 ## 📒Project Files 
 - [**SQL Queries**](https://github.com/Adaeze-Jennifer/Retail-Sales-Analysis-SQL/tree/main/sql_queries)
-- [**Query Output Screenshots**](
+- [**Query Output Screenshots**](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis/tree/main/images)
 
 ### 👤 Contact & Connection
 | | |
