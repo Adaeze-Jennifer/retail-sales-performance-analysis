@@ -117,7 +117,7 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 >- The dataset has no discount or cost fields, so the cause of Furniture's low margin cannot be confirmed.
 >- Order frequency and customer counts were not queried, so the South volume explanation is a reasonable reading, not a proven one.
 
-## Repository Structure
+## 📂Repository Structure
 
 ```text
 ├── images/         # 8 query output screenshots (01–08)
@@ -128,4 +128,4 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 ## 📒Project Notebook 
 - [**View Full Analysis**](https://github.com/Adaeze-Jennifer/Retail-Sales-Analysis-SQL/tree/main/sql_queries) - A comprehensive SQL-based analysis of retail sales data.
 - [**View Full Repository**](https://github.com/Adaeze-Jennifer/Retail-Sales-Analysis-SQL) - Full documentation, insights, and project breakdown.
-- [_Back to Top_](#Retail-Sales-Analysis-SQL) - Project overview and documentation.
+- [_↑ Back to Top_](#top)
