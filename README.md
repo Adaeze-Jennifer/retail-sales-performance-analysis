@@ -131,7 +131,9 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 
 ### 👤 Contact & Connection
 > **Name** Adaeze Jennifer Onuigbo
+> 
 > **Role** Data Analyst & Business Intelligence Analyst
+> 
 > **Connect** [Email](mailto:adaezeonuigbo15@gmail.com) | [LinkedIn](https://www.linkedin.com/in/adaezeonuigbo) | [GitHub](https://github.com/Adaeze-Jennifer) |
 
 [_↑ Back to Top_](#top)
