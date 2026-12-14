@@ -128,4 +128,12 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 ## 📒Project Notebook 
 - [**View Full Analysis**](https://github.com/Adaeze-Jennifer/Retail-Sales-Analysis-SQL/tree/main/sql_queries) - A comprehensive SQL-based analysis of retail sales data.
 - [**View Full Repository**](https://github.com/Adaeze-Jennifer/Retail-Sales-Analysis-SQL) - Full documentation, insights, and project breakdown.
+
+### 👤 Contact & Connection
+| | |
+| :---| :-- |
+| **Name** | Adaeze Jennifer Onuigbo |
+| **Role** | Data Analyst & Business Intelligence Analyst |
+| **Connect** | [Email](mailto:adaezeonuigbo15@gmail.com) \| [LinkedIn](https://www.linkedin.com/in/adaezeonuigbo) \| [GitHub](https://github.com/Adaeze-Jennifer) |
+
 - [_↑ Back to Top_](#top)
