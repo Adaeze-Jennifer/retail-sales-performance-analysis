@@ -9,7 +9,8 @@ An exploratory SQL analysis of retail orders across regions, product categories 
 * **South trails West by over $333,000** in sales, and its gap looks like a volume problem, not lower spending per order.
 
 ## 🛠Tools
-Microsoft SQL Server (querying, aggregation, filtering, ranking) and Excel (initial data validation).
+* `Microsoft SQL Server` (querying, aggregation, filtering, ranking) and
+* `Excel` (initial data validation).
   
 ## ❓Business problem
 High sales do not guarantee a healthy business. Revenue can look strong while profit is thin, and one weak category or region can hide behind a good total. This project answers three questions for retail management:
