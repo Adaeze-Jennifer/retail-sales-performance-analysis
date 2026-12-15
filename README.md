@@ -131,12 +131,11 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 
 ## 📒Project Files 
 
-| File / Folder | Description |
+| Folder / File | Description |
 | :--- | :--- |
-| **[01_data_audit.sql](https://github.com/Adaeze-Jennifer/nyc-green-taxi-analytics-etl/blob/main/SQL_Queries/01_data_audit.sql)** | Multi-year data quality audit checking row counts and missing values across 2017–2020. |
-| **[02_table_cleaning.sql](https://github.com/Adaeze-Jennifer/nyc-green-taxi-analytics-etl/blob/main/SQL_Queries/02_table_cleaning.sql)** | Filters out null `VendorID`, `trip_type`, and invalid records to build cleaned annual tables. |
-| **[03_business_logic.sql](https://github.com/Adaeze-Jennifer/nyc-green-taxi-analytics-etl/blob/main/SQL_Queries/03_business_logic.sql)** | Runs 10 analytical queries covering pricing, operations, geospatial routing, and macro trends. |
-| **[images/](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis/tree/main/images)** | Folder containing all 10 `.png` query output screenshots verifying the SQL results. |
+| **[`images/`](https://github.com)** | 8 query output screenshots (`01`–`08`) verifying the results of each SQL query. |
+| **[`sql_queries/`](https://github.com)** | 8 SQL analysis scripts (`01`–`08`) covering overview, regional, category, segment, and profitability checks. |
+| **`README.md`** | Executive summary, methodology, key findings, business implications, and recommendations. |
 
 ### 👤 Contact & Connection
 > **Name** Adaeze Jennifer Onuigbo
