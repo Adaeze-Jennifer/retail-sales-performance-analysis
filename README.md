@@ -113,7 +113,7 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 4. **Raise purchase frequency:** loyalty programs and targeted promotions across all segments.
 5.**Shift marketing and inventory spend** toward Technology and Office Supplies, the high-margin categories.
 
-## Limitations
+## ⚠️Limitations
 > [!NOTE]
 > The dataset has no discount or cost fields, so the cause of Furniture's low margin cannot be confirmed.
 >  
@@ -128,8 +128,13 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 ```
 
 ## 📒Project Files 
-- [**SQL Queries**](https://github.com/Adaeze-Jennifer/Retail-Sales-Analysis-SQL/tree/main/sql_queries)
-- [**Query Output Screenshots**](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis/tree/main/images)
+
+| File / Folder | Description |
+| :--- | :--- |
+| **[`01_data_audit.sql`](https://github.com)** | Multi-year data quality audit checking row counts and missing values across 2017–2020. |
+| **[`02_table_cleaning.sql`](https://github.com)** | Filters out null `VendorID`, `trip_type`, and invalid records to build cleaned annual tables. |
+| **[`03_business_logic.sql`](https://github.com)** | Runs 10 analytical queries covering pricing, operations, geospatial routing, and macro trends. |
+| **[`images/`](https://github.com)** | Folder containing all 10 `.png` query output screenshots verifying the SQL results. |
 
 ### 👤 Contact & Connection
 > **Name** Adaeze Jennifer Onuigbo
