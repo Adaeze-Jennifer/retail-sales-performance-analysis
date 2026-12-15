@@ -131,10 +131,10 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 
 | File / Folder | Description |
 | :--- | :--- |
-| **[`01_data_audit.sql`](https://github.com)** | Multi-year data quality audit checking row counts and missing values across 2017–2020. |
-| **[`02_table_cleaning.sql`](https://github.com)** | Filters out null `VendorID`, `trip_type`, and invalid records to build cleaned annual tables. |
-| **[`03_business_logic.sql`](https://github.com)** | Runs 10 analytical queries covering pricing, operations, geospatial routing, and macro trends. |
-| **[`images/`](https://github.com)** | Folder containing all 10 `.png` query output screenshots verifying the SQL results. |
+| **[01_data_audit.sql](https://github.com)** | Multi-year data quality audit checking row counts and missing values across 2017–2020. |
+| **[02_table_cleaning.sql](https://github.com)** | Filters out null `VendorID`, `trip_type`, and invalid records to build cleaned annual tables. |
+| **[03_business_logic.sql](https://github.com)** | Runs 10 analytical queries covering pricing, operations, geospatial routing, and macro trends. |
+| **[images/](https://github.com)** | Folder containing all 10 `.png` query output screenshots verifying the SQL results. |
 
 ### 👤 Contact & Connection
 > **Name** Adaeze Jennifer Onuigbo
