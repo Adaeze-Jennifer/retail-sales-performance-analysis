@@ -113,7 +113,7 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 2. **Build depth in Technology:** invest in Phones and Accessories alongside Copiers to reduce reliance on one sub-category.
 3. **Grow South:** focus on customer acquisition and high-value accounts.
 4. **Raise purchase frequency:** loyalty programs and targeted promotions across all segments.
-5.**Shift marketing and inventory spend** toward Technology and Office Supplies, the high-margin categories.
+5. **Shift marketing and inventory spend** toward Technology and Office Supplies, the high-margin categories.
 
 ## ⚠️Limitations
 > [!NOTE]
