@@ -30,7 +30,7 @@ High sales do not guarantee a healthy business. Revenue can look strong while pr
 
 **Full Queries:** [`SQL Queries`](https://github.com/Adaeze-Jennifer/Retail-Sales-Analysis-SQL/tree/main/sql_queries)
 
-## 📚Dataset Description
+## 📚Dataset
 Sample retail dataset of 18 fields covering orders, customers, products, and revenue: 
 <br>
 `Order_ID`, `Year`, `Order_Date`, `Month`, `Ship_Mode`, `Customer_ID`, `Customer_Name`, `Segment`, `City`, `State`, `Postal_Code`, `Region`, `Product_ID`, `Category`, `Sub_Category`, `Sales`, `Quantity`, `Profit`.
