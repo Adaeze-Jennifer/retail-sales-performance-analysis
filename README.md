@@ -28,7 +28,7 @@ High sales do not guarantee a healthy business. Revenue can look strong while pr
 | **Data&nbsp;structure** | One row per order record, covering order, customer, product, and financial fields. Profit margin is calculated as total profit divided by total sales. |
 | **Analysis&nbsp;&amp;&nbsp;output** | 8 SQL queries using aggregation, grouping, filtering, and ranking, with each result captured as a query-output screenshot. |
 
-**Full Queries:** [sql_queries](https://github.com/Adaeze-Jennifer/Retail-Sales-Analysis-SQL/tree/main/sql_queries)
+**Full Queries:** [`SQL Queries`](https://github.com/Adaeze-Jennifer/Retail-Sales-Analysis-SQL/tree/main/sql_queries)
 
 ## 📚Dataset Description
 Sample retail dataset of 18 fields covering orders, customers, products, and revenue: 
@@ -133,9 +133,9 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 
 | Folder / File | Description |
 | :--- | :--- |
-| **[`images/`](https://github.com)** | 8 query output screenshots (`01`–`08`) verifying the results of each SQL query. |
-| **[`sql_queries/`](https://github.com)** | 8 SQL analysis scripts (`01`–`08`) covering overview, regional, category, segment, and profitability checks. |
-| **`README.md`** | Executive summary, methodology, key findings, business implications, and recommendations. |
+| **[images/](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis/tree/main/images)** | 8 query output screenshots (`01`–`08`) verifying the results of each SQL query. |
+| **[sql_queries/](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis/tree/main/sql_queries)** | 8 SQL analysis scripts (`01`–`08`) covering overview, regional, category, segment, and profitability checks. |
+| **[README.md](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis/blob/main/README.md)** | Executive summary, methodology, key findings, business implications, and recommendations. |
 
 ### 👤 Contact & Connection
 > **Name** Adaeze Jennifer Onuigbo
