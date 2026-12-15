@@ -115,8 +115,9 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 
 ## Limitations
 > [!NOTE]
->- The dataset has no discount or cost fields, so the cause of Furniture's low margin cannot be confirmed.
->- Order frequency and customer counts were not queried, so the South volume explanation is a reasonable reading, not a proven one.
+> The dataset has no discount or cost fields, so the cause of Furniture's low margin cannot be confirmed.
+>  
+> Order frequency and customer counts were not queried, so the South volume explanation is a reasonable reading, not a proven one.
 
 ## 📂Repository Structure
 
