@@ -38,8 +38,6 @@ Sample retail dataset of 18 fields covering orders, customers, products, and rev
 _The data was found clean during validation, so cleaning was minimal (see the scope table above)._
 
 ## 📈Key Analytical Findings
-
-## Key Findings
 | S/N | Question | Result |
 | :---: | :--- | :--- |
 | 1 | **Total&nbsp;performance** | **$2,297,200.65** sales, **$286,396.59** profit (**12.5%** margin) |
