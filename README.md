@@ -100,13 +100,13 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 
 ## 📊Insights & Business Implications
 
-**Furniture sells, but does not earn:** High revenue paired with a thin margin points to a cost, pricing, or discounting problem that sales volume alone hides.
+* **Furniture sells, but does not earn:** High revenue paired with a thin margin points to a cost, pricing, or discounting problem that sales volume alone hides.
 
-**Technology carries the business, creating concentration risk:** Copiers alone generate roughly a fifth of total profit, meaning any dip in that single sub-category would quickly hit the bottom line.
+* **Technology carries the business, creating concentration risk:** Copiers alone generate roughly a fifth of total profit, meaning any dip in that single sub-category would quickly hit the bottom line.
 
-**South's underperformance is a volume issue, not order size:** Average order values are consistent across segments and the largest single order came from the South, pointing to a small, high-spending customer base that is likely underserved.
+* **South's underperformance is a volume issue, not order size:** Average order values are consistent across segments and the largest single order came from the South, pointing to a small, high-spending customer base that is likely underserved.
 
-**Segment spending per order is flat:** Because customers spend roughly the same amount per order across segments, revenue growth will come from driving higher purchase frequency rather than larger basket sizes.
+* **Segment spending per order is flat:** Because customers spend roughly the same amount per order across segments, revenue growth will come from driving higher purchase frequency rather than larger basket sizes.
 
 ## 💡Recommendations
 1. **Review Furniture costs and pricing:** check supplier costs, discount levels and returns, and consider dropping consistently weak sub-categories.
