@@ -1,6 +1,8 @@
 # Retail Sales Analysis: SQL Case Study📊 
 An exploratory SQL analysis of retail orders across regions, product categories and customer segments, answering 8 business questions on sales, profit and where the business should focus.
 
+![Summary](images/00_retail_sales_summary.png)
+
 ## 📌Highlights
 * **Total performance:** $2,297,200.65 in sales and $286,396.59 in profit, a margin of about **12.5%**.
 * **Furniture has a margin problem:** it is the second-largest category by sales ($741,999.74) but earns only **$18,451.10** in profit, a margin of about **2.5%** against 17% or more for Technology and Office Supplies.
