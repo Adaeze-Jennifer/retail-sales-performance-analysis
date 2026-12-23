@@ -133,7 +133,7 @@ _The data was found clean during validation, so cleaning was minimal (see the sc
 
 | Folder / File | Description |
 | :--- | :--- |
-| **[images/](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis/tree/main/images)** | 1 summary page and 8 query output screenshots (`00`–`08`) verifying the results of each SQL query. |
+| **[images/](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis/tree/main/images)** | Folder containing a SQL analysis summary page (`00`) and eight query output screenshots (`01`–`08`) documenting the results of each SQL query. |
 | **[sql_queries/](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis/tree/main/sql_queries)** | 8 SQL analysis scripts (`01`–`08`) covering overview, regional, category, segment, and profitability checks. |
 | **[README.md](https://github.com/Adaeze-Jennifer/retail-sales-performance-analysis/blob/main/README.md)** | Executive summary, methodology, key findings, business implications, and recommendations. |
 
